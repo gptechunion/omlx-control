@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">oMLX Control</title>
+  <desc id="desc">An independent macOS menu-bar companion for oMLX LaunchAgents.</desc>
+  <rect width="1280" height="640" fill="#101b1f"/>
+  <path d="M72 92H1208M72 548H1208" stroke="#435656"/>
+  <g font-family="Menlo, monospace" font-size="19" letter-spacing="2.4" fill="#a9c3bf">
+    <text x="74" y="69">LOCAL INFERENCE / MACOS</text>
+    <text x="74" y="586">INDEPENDENT COMPANION FOR OMLX</text>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#fff8e9">
+    <text x="72" y="288" font-weight="700" font-size="100" letter-spacing="-5">oMLX Control</text>
+    <text x="78" y="362" font-size="34">Start and stop your oMLX service.</text>
+    <text x="78" y="410" font-size="34">See what your Mac is using.</text>
+  </g>
+  <g fill="none" stroke="#254546">
+    <circle cx="1045" cy="318" r="155"/>
+    <circle cx="1045" cy="318" r="119"/>
+    <path d="M890 318h310m-155-155v310"/>
+  </g>
+  <path d="M900 318h70l24-45 36 92 43-112 26 65h91" fill="none" stroke="#6fe3b1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1190" cy="318" r="8" fill="#6fe3b1"/>
+</svg>

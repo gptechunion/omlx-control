@@ -1,0 +1,3 @@
+# Local build products and Finder metadata only.
+/build/
+.DS_Store
